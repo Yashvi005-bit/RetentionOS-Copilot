@@ -4,7 +4,7 @@
 
 RetentionOS Copilot is a full-stack customer retention dashboard. It analyzes customer event data, identifies high-value cart abandoners and lapsed repeat buyers, uses a Gemini-powered LangGraph workflow to propose a recovery campaign, checks it against guardrails, and simulates a human-approved dispatch.
 
-> **Live demo:** _add link_ · 
+> **Live demo:** [RetentionOS](https://frontend-two-psi-55.vercel.app/) · 
 <!-- Add a dashboard screenshot here: ![Dashboard](docs/dashboard.png) -->
 
 ## The problem
