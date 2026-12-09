@@ -25,7 +25,7 @@ import {
   Zap,
 } from "lucide-react";
 
-const API_BASE = "";
+const API_BASE = "https://retentionos-copilot.onrender.com";
 const CHANNELS = ["WhatsApp", "Push", "Email"];
 const TRACE_STEPS = [
   { key: "scan", title: "Funnel & Cohort Scan", icon: BarChart3 },
